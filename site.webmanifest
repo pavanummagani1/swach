@@ -1,0 +1,23 @@
+{
+  "name": "Swach Farm — Pure Farm-Fresh Dairy",
+  "short_name": "Swach Farm",
+  "description": "100% pure, preservative-free milk, ghee, paneer, curd, butter and honey delivered fresh across Hyderabad.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1E50E0",
+  "icons": [
+    {
+      "src": "assets/images/logo-swachfarm.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/images/logo-swachfarm.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
